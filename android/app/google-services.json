@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "280706894701",
+    "project_id": "goalzy-2d37e",
+    "storage_bucket": "goalzy-2d37e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:280706894701:android:80d0716dcc98c3d4c06864",
+        "android_client_info": {
+          "package_name": "com.example.goalzy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeCefqaJnJnuXE1uh_VowbSG-Ijm9xw7E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
